@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Mahjong Calm Daily</title>
+<meta name="description" content="Privacy policy for Mahjong Calm Daily, a calm mahjong solitaire game with large tiles.">
+<style>
+  :root {
+    --cream: #FFF9EF;
+    --ink: #2C2A26;
+    --soft: #5E574C;
+    --jade: #1F6F5C;
+    --jade-soft: #E4F1EC;
+    --terracotta: #C4643C;
+    --line: #E9DDC9;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: linear-gradient(180deg, #FFFBF3 0%, #FBF2E2 100%);
+    color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 22px 64px; }
+  header { margin-bottom: 28px; }
+  .badge {
+    display: inline-block;
+    background: var(--jade-soft);
+    color: var(--jade);
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    padding: 6px 12px;
+    border-radius: 999px;
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(30px, 6vw, 42px);
+    line-height: 1.1;
+    margin: 16px 0 8px;
+  }
+  .meta { color: var(--soft); font-size: 14px; }
+  .meta strong { color: var(--ink); }
+  .card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 20px 22px;
+    box-shadow: 0 10px 26px rgba(80, 60, 30, .07);
+    margin: 22px 0;
+  }
+  .card h2 { margin-top: 0; }
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 22px;
+    margin: 34px 0 10px;
+  }
+  h3 { font-size: 16px; margin: 22px 0 6px; }
+  p, li { color: var(--soft); }
+  strong { color: var(--ink); }
+  a { color: var(--jade); text-underline-offset: 3px; }
+  ul { padding-left: 20px; }
+  li { margin: 4px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14.5px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: #FFF6E8; color: var(--ink); font-size: 13px; letter-spacing: .03em; text-transform: uppercase; }
+  td:first-child { color: var(--ink); font-weight: 600; width: 42%; }
+  .note {
+    background: var(--jade-soft);
+    border-left: 4px solid var(--jade);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin: 18px 0;
+  }
+  .note p { color: #174F42; margin: 0; }
+  .contact {
+    background: linear-gradient(135deg, #FFF4E2, #FFEBD6);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 20px 22px;
+    margin-top: 30px;
+  }
+  .contact p { margin: 4px 0; }
+  footer { margin-top: 36px; color: #8B8272; font-size: 12.5px; line-height: 1.6; }
+  @media (max-width: 520px) {
+    .wrap { padding: 22px 16px 48px; }
+    table, thead, tbody, tr, td, th { display: block; width: 100%; }
+    thead { display: none; }
+    tr { border-bottom: 1px solid var(--line); padding: 8px 0; }
+    td { border: none; padding: 2px 0; }
+    td:first-child { width: auto; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="badge">Mahjong Calm Daily</span>
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      <strong>Last updated:</strong> 26 December 2026<br>
+      <strong>Applies to:</strong> Mahjong Calm Daily (com.buildwithhaseeb.mahjongcalm) for Android<br>
+      <strong>Developer:</strong> Build With Haseeb
+    </p>
+  </header>
+
+  <div class="note">
+    <p><strong>The short version:</strong> Mahjong Calm Daily is a calm mahjong solitaire game played online. You do not need an account, and your game progress stays on your device. We do not sell your data. The only third parties involved are Google AdMob, which supplies the ads that keep the game free, and a Google connectivity endpoint that tells the app whether you are online.</p>
+  </div>
+
+  <h2>1. The connection check</h2>
+  <p>The game is online-only. At start-up, and every few seconds while you play, the app sends a tiny HTTPS request to a Google "204 No Content" endpoint (for example <code>clients3.google.com/generate_204</code>) to confirm that the device can really reach the internet. This request carries <strong>no personal data and no game data</strong> — only the standard connection information any web request includes (IP address, TLS handshake). It is used for one purpose: deciding whether the game may run. If the check fails, the game pauses and shows an "Internet connection required to play" screen.</p>
+
+  <h2>2. What we store on your device</h2>
+  <p>The game saves the following in the app's private storage (Android SharedPreferences):</p>
+  <table>
+    <thead>
+      <tr><th>Stored locally</th><th>Why</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Current level, stars per level, coins</td><td>So you can continue where you left off</td></tr>
+      <tr><td>Booster counts (Hint, Shuffle, Undo)</td><td>So your boosters are still there next time</td></tr>
+      <tr><td>Daily streak, best streak, completed daily dates</td><td>To draw your streak calendar</td></tr>
+      <tr><td>Tutorial seen flag</td><td>So the one-line tutorial only shows once</td></tr>
+      <tr><td>Selected tile set</td><td>To remember your favourite look</td></tr>
+      <tr><td>Music and sound on/off</td><td>To respect your sound choices</td></tr>
+      <tr><td>Levels completed, last interstitial timestamp</td><td>To respect the ad-frequency rules</td></tr>
+    </tbody>
+  </table>
+  <p>This information <strong>never leaves your device</strong>. It is not uploaded, shared, sold or used for advertising. Deleting the app, or tapping <strong>Reset all progress</strong> in Settings, removes it permanently.</p>
+
+  <h2>3. What we do not collect</h2>
+  <ul>
+    <li>No name, email address, phone number or postal address</li>
+    <li>No account or sign-in</li>
+    <li>No contacts, photos, files, calendar or precise location</li>
+    <li>No analytics or crash-reporting SDK</li>
+    <li>No cross-app tracking beyond what Google AdMob does for advertising</li>
+  </ul>
+
+  <h2>4. Advertising (Google AdMob)</h2>
+  <p>The game is free and supported by ads served by <strong>Google AdMob</strong>. There are three ad formats:</p>
+  <ul>
+    <li><strong>Banner</strong> — a small strip at the bottom of the screen. It sits in its own reserved area and never covers the board.</li>
+    <li><strong>Interstitial</strong> — a full-screen ad that can appear only when you tap <strong>Next Level</strong> on the win card, after an odd-numbered level (1, 3, 5 …). It never appears in the middle of a puzzle.</li>
+    <li><strong>Rewarded video</strong> — plays only when you tap a button that offers an extra Hint, Shuffle or Undo, or extra time when the clock runs out. You always choose whether to watch it, and the reward is granted only if you finish the video.</li>
+  </ul>
+  <p>To serve and measure ads, Google and its partners may collect and process:</p>
+  <ul>
+    <li>Device identifiers, including the Android advertising ID</li>
+    <li>IP address and approximate (coarse) location derived from it</li>
+    <li>Ad interactions such as impressions, clicks and video views</li>
+    <li>App interactions such as launches and sessions</li>
+    <li>Diagnostic data such as crash and performance information</li>
+  </ul>
+  <p>This data is processed by Google under its own policies:</p>
+  <ul>
+    <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></li>
+    <li><a href="https://policies.google.com/technologies/ads">Google advertising technologies</a></li>
+    <li><a href="https://adssettings.google.com">Manage your ad settings</a></li>
+  </ul>
+
+  <h2>5. Consent</h2>
+  <p>Where the law requires it — for example in the European Economic Area, the United Kingdom and Switzerland — the game uses Google's <strong>User Messaging Platform (UMP)</strong> to ask for your consent before personalised ads are shown. You can accept, reject or change individual purposes. If you decline, ads still appear but are not personalised.</p>
+  <p>You can change your mind at any time: open <strong>Settings → Ad privacy choices</strong> inside the game. That entry point appears whenever Google reports that it is required for your region.</p>
+
+  <h2>6. Children</h2>
+  <p>The game is a general-audience puzzle game and is <strong>not directed to children under 13</strong> (or the equivalent minimum age in your country). We do not knowingly collect personal information from children. If you believe a child has provided personal information, contact us and we will help you remove it.</p>
+
+  <h2>7. Your choices and rights</h2>
+  <ul>
+    <li><strong>Reset everything:</strong> Settings → Reset all progress removes all local game data.</li>
+    <li><strong>Sound and music:</strong> switch either off at any time in Settings.</li>
+    <li><strong>Ad personalisation:</strong> reset or delete your advertising ID in Android settings (Settings → Google → Ads), or use <strong>Settings → Ad privacy choices</strong> when it is shown.</li>
+    <li><strong>GDPR / UK GDPR / CCPA requests:</strong> you may ask what data we hold, request deletion, or object to processing. Because game progress lives only on your device and we hold no server records, we usually have nothing to look up — but email us and we will respond within 30 days.</li>
+  </ul>
+
+  <h2>8. Data retention</h2>
+  <p>Local game data stays on your device until you delete it (Reset all progress, clearing app storage, or uninstalling the app). We keep no copies. Ad-related data is retained by Google under Google's own retention policies.</p>
+
+  <h2>9. International transfers</h2>
+  <p>We do not transfer data ourselves. Google may process ad data in countries other than yours, including the United States, under the safeguards described in Google's privacy policy.</p>
+
+  <h2>10. Security</h2>
+  <p>The game stores no personal data on any server, so there is no account or database to breach. Local data is protected by the Android app sandbox, and all network traffic — the connectivity check and ads — uses HTTPS.</p>
+
+  <h2>11. Changes to this policy</h2>
+  <p>We may update this policy as the game evolves. Material changes will be reflected in the policy published with the app, in the store listing, and in the "Last updated" date above. Continuing to use the game after an update means you accept the revised policy.</p>
+
+  <div class="contact">
+    <h2 style="margin-top:0">12. Contact</h2>
+    <p>Questions about privacy? Email <strong><a href="mailto:haseebnawaz589@gmail.com">haseebnawaz589@gmail.com</a></strong> and we will reply as quickly as we can.</p>
+  </div>
+
+  <footer>
+    Mahjong Calm Daily is an independent game. Google, Google Play and AdMob are trademarks of Google LLC. The classic mahjong suits (dots, bamboo, characters, winds, dragons, flowers and seasons) are part of the public tradition of the game; all artwork, symbols, backgrounds and sounds in this app were created for it.
+  </footer>
+
+</div>
+</body>
+</html>
