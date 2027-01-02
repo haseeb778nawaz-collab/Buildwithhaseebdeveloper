@@ -2,6 +2,14 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
+      "source": "/carromza-privacy",
+      "destination": "/carromza-privacy/index.html"
+    },
+    {
+      "source": "/carromza-privacy/",
+      "destination": "/carromza-privacy/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
